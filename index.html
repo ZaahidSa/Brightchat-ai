@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10131d" />
+  <meta name="description" content="BrightChat — a simple AI assistant." />
+  <title>BrightChat AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><span>BrightChat</span></div>
+      <button class="new-chat" id="new-chat">＋ <span>New chat</span></button>
+      <div class="sidebar-note">
+        <span class="tiny-label">YOUR AI SPACE</span>
+        <p>Ask questions, explore ideas, and get help with everyday tasks.</p>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div><span>AI assistant</span>
+      </div>
+    </aside>
+
+    <section class="chat-panel">
+      <header class="topbar">
+        <div><div class="mobile-brand">✦ BrightChat</div><span class="model-label">AI ASSISTANT <span class="live-dot"></span></span></div>
+        <button class="clear-button" id="clear-chat" title="Clear conversation">Clear chat</button>
+      </header>
+
+      <div class="conversation" id="conversation" aria-live="polite">
+        <section class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <p class="eyebrow">YOUR AI ASSISTANT</p>
+          <h1>What can I help<br><span>you with today?</span></h1>
+          <p class="welcome-copy">Ask anything. Brainstorm, learn something new, or work through an idea.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain a difficult topic in simple words."><span>↗</span> Explain a topic simply</button>
+            <button class="suggestion" data-prompt="Help me brainstorm a creative project."><span>✧</span> Brainstorm an idea</button>
+            <button class="suggestion" data-prompt="Help me make a plan for this week."><span>▦</span> Make a plan</button>
+            <button class="suggestion" data-prompt="Teach me something interesting in five minutes."><span>⌁</span> Teach me something</button>
+          </div>
+        </section>
+        <div class="messages" id="messages"></div>
+      </div>
+
+      <form class="composer-wrap" id="chat-form">
+        <div class="composer">
+          <textarea id="message-input" rows="1" placeholder="Message BrightChat..." aria-label="Your message"></textarea>
+          <button class="send-button" id="send-button" type="submit" aria-label="Send message">↑</button>
+        </div>
+        <p class="disclaimer">BrightChat can make mistakes. Check important information.</p>
+      </form>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
